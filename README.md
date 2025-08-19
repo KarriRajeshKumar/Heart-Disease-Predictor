@@ -15,7 +15,7 @@ This project aims to use various ML models to predict heart disease based on pat
 ## 🚀 Demo
 
 Try the live demo (if deployed):  
-**[🔗 Live App](#)** ← *((https://heart-disease-predictor-app-rajesh.streamlit.app/)/)*
+**[🔗 Live App](#)** ← *((https://heart-disease-predictor-app-rajesh.streamlit.app/)*
 
 ---
 
